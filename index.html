@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WG-Kasse – WG-Ausgaben fair teilen</title>
+<meta name="description" content="WG-Kasse: Gemeinsame Ausgaben in der WG erfassen, gleich oder individuell aufteilen und mit möglichst wenigen Überweisungen ausgleichen. Läuft im Browser, ohne Anmeldung.">
+<meta property="og:title" content="WG-Kasse – WG-Ausgaben fair teilen">
+<meta property="og:description" content="WG-Kasse: Gemeinsame Ausgaben in der WG erfassen, gleich oder individuell aufteilen und mit möglichst wenigen Überweisungen ausgleichen. Läuft im Browser, ohne Anmeldung.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💶</text></svg>">
+<link rel="stylesheet" href="assets/base.css">
+<style>:root{--accent:#0f766e;--accent-soft:#e3f3f1}</style>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><span class="logo" aria-hidden="true">€</span>WG-Kasse</a>
+  <nav class="main" aria-label="Hauptnavigation"><ul>
+    <li><a href="index.html#features">Funktionen</a></li>
+    <li><a href="index.html#preise">Preise</a></li>
+    <li><a href="index.html#faq">FAQ</a></li>
+    <li><a href="app.html">App öffnen</a></li>
+  </ul></nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Für WGs, Pärchen &amp; Reisegruppen</span>
+    <h1>Schluss mit „Wer schuldet wem?“</h1>
+    <p class="lead">Erfasse Einkäufe, Miete-Nebenkosten oder den Pizza-Abend in Sekunden. WG-Kasse rechnet die Salden aus und zeigt, wer wem wie viel überweisen muss – mit so wenigen Überweisungen wie möglich.</p>
+    <div class="cta">
+      <a class="btn" href="app.html">App kostenlos öffnen</a>
+      <a class="btn secondary" href="#preise">Preise ansehen</a>
+    </div>
+    <p class="muted" style="font-size:.9rem;margin-top:1rem">Ohne Anmeldung · Daten bleiben auf deinem Gerät · Läuft im Browser</p>
+  </div>
+  <div class="mock" aria-hidden="true"><p style="margin:0 0 .6rem;font-weight:800">Beispiel-WG · Ausgleich</p>
+    <table><tbody>
+    <tr><td>Sam → Alex</td><td class="num">19,54 €</td></tr>
+    <tr><td>Robin → Alex</td><td class="num">11,53 €</td></tr>
+    </tbody></table>
+    <p class="muted" style="font-size:.85rem;margin:.6rem 0 0">Fiktive Beispieldaten – so sieht die Ausgleichs-Übersicht aus.</p></div>
+</div></section>
+
+<section class="block" id="features"><div class="wrap">
+  <h2>Funktionen</h2>
+  <p class="sub">Alles, was eine WG-Kasse braucht – ohne Tabellenchaos und ohne Konto.</p>
+  <div class="grid">
+    <article class="card"><div class="icon" aria-hidden="true">👥</div><h3>Mitglieder in Sekunden</h3><p>Namen eintragen, fertig. Keine Registrierung, keine E-Mail-Adressen nötig.</p></article>
+    <article class="card"><div class="icon" aria-hidden="true">⚖️</div><h3>Gleich oder individuell</h3><p>Ausgaben gleichmäßig auf ausgewählte Personen verteilen oder exakte Einzelbeträge festlegen – centgenau.</p></article>
+    <article class="card"><div class="icon" aria-hidden="true">📊</div><h3>Salden auf einen Blick</h3><p>Sieh sofort, wer im Plus und wer im Minus ist und wie viel jede Person bezahlt hat.</p></article>
+    <article class="card"><div class="icon" aria-hidden="true">🔁</div><h3>Minimaler Ausgleich</h3><p>Der Ausgleichsplan reduziert die Zahl der Überweisungen. Bezahlte Ausgleiche lassen sich mit einem Klick verbuchen.</p></article>
+    <article class="card"><div class="icon" aria-hidden="true">🖨️</div><h3>Export &amp; Druck</h3><p>CSV für Excel/LibreOffice, druckbare Zusammenfassung (auch als PDF) und JSON-Backup.</p></article>
+    <article class="card"><div class="icon" aria-hidden="true">🔒</div><h3>Lokal &amp; privat</h3><p>Alle Daten bleiben im localStorage deines Browsers. Kein Server, kein Tracking.</p></article>
+  </div>
+</div></section>
+
+<section class="block" style="background:var(--surface)"><div class="wrap">
+  <h2>So funktioniert’s</h2>
+  <div class="grid">
+    <article class="card"><h3>1. Mitglieder anlegen</h3><p>Trage alle Mitbewohner:innen ein.</p></article>
+    <article class="card"><h3>2. Ausgaben erfassen</h3><p>Betrag, wer bezahlt hat und wie geteilt wird.</p></article>
+    <article class="card"><h3>3. Ausgleichen</h3><p>WG-Kasse zeigt, wer wem überweist – fertig.</p></article>
+  </div>
+</div></section>
+
+<section class="block" id="preise"><div class="wrap">
+  <h2>Preise</h2>
+  <p class="sub">Transparent und monatlich kündbar. Hinweis: Dies ist ein Produkt-Prototyp – der Checkout ist eine Demo, es findet keine echte Zahlung statt.</p>
+  <div class="grid">
+    <article class="card price" aria-labelledby="plan-free">
+      
+      <h3 id="plan-free">Free</h3>
+      <div class="amount">0 € <small>für immer</small></div>
+      <p>Für den Einstieg</p>
+      <ul><li>Bis zu 4 Mitglieder</li><li>Gleiche &amp; individuelle Aufteilung</li><li>Salden &amp; Ausgleichsplan</li><li>Lokale Speicherung</li></ul>
+      <a class="btn secondary" href="app.html">Kostenlos starten</a>
+    </article>
+    <article class="card price featured" aria-labelledby="plan-pro">
+      <span class="badge">Beliebt</span>
+      <h3 id="plan-pro">Pro</h3>
+      <div class="amount">2,99 € <small>/ Monat</small></div>
+      <p>Für eine Person, die die Kasse führt</p>
+      <ul><li>Unbegrenzte Mitglieder</li><li>CSV-Export &amp; Druckansicht</li><li>JSON-Backup &amp; Wiederherstellung</li><li>Mehrere Kassen (geplant)</li></ul>
+      <a class="btn" href="checkout.html?plan=pro">Pro wählen (Demo)</a>
+    </article>
+    <article class="card price" aria-labelledby="plan-wg-flat">
+      
+      <h3 id="plan-wg-flat">WG-Flat</h3>
+      <div class="amount">4,99 € <small>/ Monat pro WG</small></div>
+      <p>Pro-Funktionen für die ganze WG</p>
+      <ul><li>Alles aus Pro</li><li>Für alle Mitglieder einer WG</li><li>Gemeinsame Kassen (geplant)</li><li>Priorisierter Support (geplant)</li></ul>
+      <a class="btn secondary" href="checkout.html?plan=wg-flat">WG-Flat wählen (Demo)</a>
+    </article>
+  </div>
+</div></section>
+
+<section class="block" id="faq"><div class="wrap">
+  <h2>Häufige Fragen</h2>
+  <details><summary>Brauche ich ein Konto?</summary><p>Nein. WG-Kasse läuft komplett im Browser. Es gibt keine Anmeldung.</p></details>
+  <details><summary>Wo werden meine Daten gespeichert?</summary><p>Ausschließlich lokal im localStorage deines Browsers auf deinem Gerät. Mit dem JSON-Backup kannst du die Daten sichern oder auf ein anderes Gerät übertragen.</p></details>
+  <details><summary>Wie wird bei krummen Beträgen gerundet?</summary><p>Intern wird in Cent gerechnet. Bleiben beim gleichmäßigen Teilen Rest-Cent übrig, werden sie der Reihe nach auf die Beteiligten verteilt – die Summe stimmt immer exakt.</p></details>
+  <details><summary>Kann ich wirklich schon bezahlen?</summary><p>Nein. WG-Kasse ist derzeit ein Prototyp. Der Checkout ist eine klar gekennzeichnete Demo ohne echte Zahlung; in der Demo sind alle Funktionen freigeschaltet.</p></details>
+  <details><summary>Funktioniert das auf dem Handy?</summary><p>Ja, die Oberfläche ist für Smartphone, Tablet und Desktop optimiert.</p></details>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <span>© 2026 WG-Kasse · Alle Rechte vorbehalten</span>
+  <span>Impressum: [PLATZHALTER] · Datenschutz: Daten bleiben lokal im Browser</span>
+</div></footer>
+</body>
+</html>

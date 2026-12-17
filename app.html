@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WG-Kasse – App</title>
+<meta name="description" content="WG-Kasse: Ausgaben in der WG erfassen, fair aufteilen und mit wenigen Überweisungen ausgleichen.">
+<link rel="stylesheet" href="assets/base.css">
+<style>:root{--accent:#0f766e;--accent-soft:#e3f3f1}</style>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><span class="logo" aria-hidden="true">€</span>WG-Kasse</a>
+  <nav class="main" aria-label="Hauptnavigation"><ul>
+    <li><a href="index.html">Start</a></li>
+    <li><a href="app.html" aria-current="page">App</a></li>
+    <li><a href="checkout.html">Tarife</a></li>
+  </ul></nav>
+  <span class="plan-pill" id="plan-pill">Plan: Free</span>
+</div></header>
+
+<main id="main" class="app-main"><div class="wrap">
+  <h1 class="sr-only">WG-Kasse App</h1>
+  <div class="panel">
+    <div class="row" style="align-items:end">
+      <div class="field" style="flex:2 1 220px">
+        <label for="wg-name">Name eurer WG / Gruppe</label>
+        <input id="wg-name" placeholder="z. B. WG Gartenstraße">
+      </div>
+      <div class="field no-print" style="flex:0 0 auto;display:flex;gap:.5rem;flex-wrap:wrap">
+        <button class="btn secondary" id="btn-demo" type="button">Beispieldaten laden</button>
+        <button class="btn danger" id="btn-reset" type="button">Alles löschen</button>
+      </div>
+    </div>
+    <p class="muted" style="margin:0">Alle Daten bleiben lokal in deinem Browser (localStorage). Nichts wird an einen Server gesendet.</p>
+  </div>
+
+  <div class="app-grid">
+    <section class="panel no-print" aria-labelledby="h-members">
+      <h2 id="h-members">1. Mitglieder</h2>
+      <form id="member-form" class="row" style="align-items:end">
+        <div class="field"><label for="member-name">Name</label><input id="member-name" autocomplete="off" required maxlength="40"></div>
+        <div class="field" style="flex:0 0 auto"><button class="btn" type="submit">Hinzufügen</button></div>
+      </form>
+      <div id="member-list" aria-live="polite"></div>
+    </section>
+
+    <section class="panel no-print" aria-labelledby="h-exp">
+      <h2 id="h-exp">2. Ausgabe erfassen</h2>
+      <form id="expense-form" novalidate>
+        <div class="row">
+          <div class="field"><label for="exp-desc">Beschreibung</label><input id="exp-desc" maxlength="80" placeholder="z. B. Wocheneinkauf"></div>
+          <div class="field"><label for="exp-amount">Betrag (€)</label><input id="exp-amount" inputmode="decimal" placeholder="0,00"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="exp-payer">Bezahlt von</label><select id="exp-payer"></select></div>
+          <div class="field"><label for="exp-date">Datum</label><input id="exp-date" type="date"></div>
+        </div>
+        <fieldset class="field" style="border:0;padding:0;margin:0 0 .6rem">
+          <legend style="font-weight:600;font-size:.92rem;margin-bottom:.3rem">Aufteilung</legend>
+          <label style="display:inline-flex;gap:.4rem;margin-right:1rem;font-weight:500"><input type="radio" name="mode" value="equal" checked> Gleichmäßig</label>
+          <label style="display:inline-flex;gap:.4rem;font-weight:500"><input type="radio" name="mode" value="custom"> Individuelle Beträge</label>
+        </fieldset>
+        <div id="split-area"></div>
+        <p id="exp-error" class="neg" role="alert" style="min-height:1.2em;margin:.3rem 0"></p>
+        <button class="btn" type="submit">Ausgabe speichern</button>
+      </form>
+    </section>
+  </div>
+
+  <section class="panel" aria-labelledby="h-bal">
+    <h2 id="h-bal">3. Salden &amp; Ausgleich</h2>
+    <div class="app-grid">
+      <div>
+        <h3 style="font-size:1rem;margin:.2rem 0 .5rem">Wer steht wie da?</h3>
+        <div class="table-scroll" id="balance-table"></div>
+      </div>
+      <div>
+        <h3 style="font-size:1rem;margin:.2rem 0 .5rem">Wer zahlt wem?</h3>
+        <div id="settle-list" aria-live="polite"></div>
+      </div>
+    </div>
+    <div class="row no-print" style="margin-top:1rem">
+      <button class="btn secondary" id="btn-csv" type="button">CSV exportieren</button>
+      <button class="btn secondary" id="btn-print" type="button">Zusammenfassung drucken / PDF</button>
+      <button class="btn secondary" id="btn-json" type="button">Backup (JSON)</button>
+      <label class="btn secondary" for="import-json" style="margin:0">Backup laden<input id="import-json" type="file" accept="application/json,.json" class="sr-only"></label>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-list">
+    <h2 id="h-list">Verlauf</h2>
+    <div class="table-scroll" id="expense-table"></div>
+  </section>
+</div></main>
+
+<footer class="site"><div class="wrap">
+  <span>© 2026 WG-Kasse · Alle Rechte vorbehalten</span>
+  <span><a href="index.html#faq">FAQ</a> · Impressum: [PLATZHALTER]</span>
+</div></footer>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
